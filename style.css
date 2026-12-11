@@ -62,7 +62,7 @@ button, input, select, textarea {
 
 .section-label {
     color: var(--green-light);
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 800;
     letter-spacing: 2.2px;
 }
@@ -220,7 +220,7 @@ em {
     align-items: center;
     gap: 12px;
     color: var(--gold);
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 800;
     letter-spacing: 2.5px;
 }
@@ -291,7 +291,7 @@ em {
 .hero-note {
     margin-top: 37px;
     color: rgba(255,255,255,.78);
-    font-size: 11px;
+    font-size: 12px;
     letter-spacing: .4px;
 }
 
@@ -382,7 +382,7 @@ em {
 .image-stamp span,
 .image-stamp small {
     color: var(--muted);
-    font-size: 9px;
+    font-size: 12px;
     font-weight: 800;
     letter-spacing: 1.5px;
 }
@@ -478,7 +478,7 @@ em {
     border-radius: 3px;
     background: var(--gold);
     color: var(--green-dark);
-    font-size: 9px;
+    font-size: 12px;
     font-weight: 800;
     letter-spacing: 1px;
 }
@@ -510,7 +510,7 @@ em {
     display: inline-block;
     margin-top: 14px;
     color: var(--green);
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 800;
 }
 
@@ -567,7 +567,7 @@ em {
 
 .destination-info span {
     color: var(--gold);
-    font-size: 9px;
+    font-size: 12px;
     font-weight: 800;
     letter-spacing: 1.8px;
 }
@@ -578,7 +578,7 @@ em {
 }
 
 .destination-info a {
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 800;
 }
 
